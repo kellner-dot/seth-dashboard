@@ -1,6 +1,6 @@
 {
  "generated": "uptime poller",
- "generated_iso": "2026-12-02T08:12:04+0000",
+ "generated_iso": "2026-12-02T10:41:13+0000",
  "services": [
   {
    "name": "Gaming PC",
@@ -35,7 +35,7 @@
     null,
     null,
     null,
-    100.0
+    90.2
    ]
   },
   {
@@ -184,7 +184,7 @@
   },
   {
    "name": "onn ADB fwd",
-   "online": false,
+   "online": true,
    "days": [
     82.8,
     81.9,
@@ -215,7 +215,7 @@
     null,
     null,
     null,
-    68.9
+    72.1
    ]
   },
   {
