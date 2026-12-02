@@ -1,36 +1,28 @@
 {
  "generated": "logtail poller",
- "generated_iso": "2026-12-02T11:01:00+0000",
+ "generated_iso": "2026-12-02T13:10:55+0000",
  "sources": [
   {
    "name": "Emby Server",
    "lines": [
     {
-     "t": "\tMediaBrowser.Model.Net.HttpException: MediaBrowser.Model.Net.HttpException: NotFound",
+     "t": "2026-12-02 07:23:04.131 Error Trakt: Event details incomplete. Cannot process current media",
      "c": "err"
     },
     {
-     "t": "2026-12-02 05:34:38.882 Error LiveTvManager: Error getting programs for channel RACER Select",
+     "t": "2026-12-02 07:23:06.410 Error Trakt: Event details incomplete. Cannot process current media",
      "c": "err"
     },
     {
-     "t": "\t*** Error Report ***",
+     "t": "2026-12-02 07:53:01.999 Error Trakt: Event details incomplete. Cannot process current media",
      "c": "err"
     },
     {
-     "t": "\tMediaBrowser.Model.Net.HttpException: MediaBrowser.Model.Net.HttpException: NotFound",
+     "t": "2026-12-02 07:53:04.344 Error Trakt: Event details incomplete. Cannot process current media",
      "c": "err"
     },
     {
-     "t": "2026-12-02 05:53:01.916 Error Trakt: Event details incomplete. Cannot process current media",
-     "c": "err"
-    },
-    {
-     "t": "2026-12-02 05:53:04.255 Error Trakt: Event details incomplete. Cannot process current media",
-     "c": "err"
-    },
-    {
-     "t": "2026-12-02 05:53:06.561 Error Trakt: Event details incomplete. Cannot process current media",
+     "t": "2026-12-02 07:53:06.673 Error Trakt: Event details incomplete. Cannot process current media",
      "c": "err"
     }
    ]
@@ -39,7 +31,7 @@
    "name": "Fleet Pollers",
    "lines": [
     {
-     "t": "[refresh.log] #2 Schizopolis & Friends: American Beauty (program)",
+     "t": "[refresh.log] #2 Schizopolis & Friends: Being John Malkovich (program)",
      "c": "ok"
     },
     {
@@ -47,43 +39,43 @@
      "c": "ok"
     },
     {
-     "t": "[refresh.log] #4 Late Night Lynch: Match Point (program)",
+     "t": "[refresh.log] #4 Late Night Lynch: Nomadland (program)",
      "c": "ok"
     },
     {
-     "t": "[refresh.log] #5 SethTV Shuffle: Desert Warrior (program)",
+     "t": "[refresh.log] #5 SethTV Shuffle: Black Moon (program)",
      "c": "ok"
     },
     {
-     "t": "[refresh.log] [2026-11-25T11:43:16+00:00] publishing to GitHub...",
+     "t": "[refresh.log] [2026-12-02T11:43:15+00:00] publishing to GitHub...",
      "c": "ok"
     },
     {
-     "t": "[refresh.log] [2026-11-25T11:44:00+00:00] NOTE (worker 2026-11-25 run): script aborted at publishing step, twenty-third day in a row - Drive GitHub PAT fetch return",
-     "c": "ok"
-    },
-    {
-     "t": "[supervision.lo] 2026-12-02T06:55:47-04:00 [relay-supervisor] ERROR: ALERT: scheduled task KaviTV-relay not found; cannot recover",
+     "t": "[refresh.log] [2026-12-02T11:44:00+00:00] NOTE (worker 2026-12-02 run): script aborted at publishing step, same stale-Drive-ID failure as the prior runs - Drive Git",
      "c": "err"
     },
     {
-     "t": "[supervision.lo] 2026-12-02T06:55:47-04:00 [relay-supervisor] ERROR: relay DOWN after recovery attempt (consecutive failures: 7182)",
+     "t": "[supervision.lo] 2026-12-02T09:05:48-04:00 [relay-supervisor] ERROR: ALERT: scheduled task KaviTV-relay not found; cannot recover",
      "c": "err"
     },
     {
-     "t": "[supervision.lo] 2026-12-02T07:00:43-04:00 [relay-supervisor] WARN: relay health check failed; classifying via task state",
+     "t": "[supervision.lo] 2026-12-02T09:05:48-04:00 [relay-supervisor] ERROR: relay DOWN after recovery attempt (consecutive failures: 7208)",
      "c": "err"
     },
     {
-     "t": "[supervision.lo] 2026-12-02T07:00:49-04:00 [relay-supervisor] WARN: endpoint down; task=None listener=None relay_procs=0",
+     "t": "[supervision.lo] 2026-12-02T09:10:46-04:00 [relay-supervisor] WARN: relay health check failed; classifying via task state",
+     "c": "err"
+    },
+    {
+     "t": "[supervision.lo] 2026-12-02T09:10:53-04:00 [relay-supervisor] WARN: endpoint down; task=None listener=None relay_procs=0",
      "c": "warn"
     },
     {
-     "t": "[supervision.lo] 2026-12-02T07:00:49-04:00 [relay-supervisor] ERROR: ALERT: scheduled task KaviTV-relay not found; cannot recover",
+     "t": "[supervision.lo] 2026-12-02T09:10:53-04:00 [relay-supervisor] ERROR: ALERT: scheduled task KaviTV-relay not found; cannot recover",
      "c": "err"
     },
     {
-     "t": "[supervision.lo] 2026-12-02T07:00:49-04:00 [relay-supervisor] ERROR: relay DOWN after recovery attempt (consecutive failures: 7183)",
+     "t": "[supervision.lo] 2026-12-02T09:10:53-04:00 [relay-supervisor] ERROR: relay DOWN after recovery attempt (consecutive failures: 7209)",
      "c": "err"
     }
    ]
