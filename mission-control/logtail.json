@@ -1,20 +1,28 @@
 {
  "generated": "logtail poller",
- "generated_iso": "2026-11-25T22:11:59+0000",
+ "generated_iso": "2026-12-02T03:11:06+0000",
  "sources": [
   {
    "name": "Emby Server",
    "lines": [
     {
-     "t": "2026-11-25 16:53:17.050 Error Trakt: Event details incomplete. Cannot process current media",
+     "t": "2026-12-01 21:23:05.009 Error Trakt: Event details incomplete. Cannot process current media",
      "c": "err"
     },
     {
-     "t": "2026-11-25 16:53:34.517 Error Trakt: Event details incomplete. Cannot process current media",
+     "t": "2026-12-01 21:23:07.342 Error Trakt: Event details incomplete. Cannot process current media",
      "c": "err"
     },
     {
-     "t": "2026-11-25 16:53:51.942 Error Trakt: Event details incomplete. Cannot process current media",
+     "t": "2026-12-01 21:53:02.892 Error Trakt: Event details incomplete. Cannot process current media",
+     "c": "err"
+    },
+    {
+     "t": "2026-12-01 21:53:05.224 Error Trakt: Event details incomplete. Cannot process current media",
+     "c": "err"
+    },
+    {
+     "t": "2026-12-01 21:53:07.557 Error Trakt: Event details incomplete. Cannot process current media",
      "c": "err"
     }
    ]
@@ -47,27 +55,27 @@
      "c": "ok"
     },
     {
-     "t": "[supervision.lo] 2026-11-25T18:05:57-04:00 [relay-supervisor] ERROR: ALERT: scheduled task KaviTV-relay not found; cannot recover",
+     "t": "[supervision.lo] 2026-12-01T23:06:02-04:00 [relay-supervisor] ERROR: ALERT: scheduled task KaviTV-relay not found; cannot recover",
      "c": "err"
     },
     {
-     "t": "[supervision.lo] 2026-11-25T18:05:57-04:00 [relay-supervisor] ERROR: relay DOWN after recovery attempt (consecutive failures: 7078)",
+     "t": "[supervision.lo] 2026-12-01T23:06:02-04:00 [relay-supervisor] ERROR: relay DOWN after recovery attempt (consecutive failures: 7101)",
      "c": "err"
     },
     {
-     "t": "[supervision.lo] 2026-11-25T18:10:56-04:00 [relay-supervisor] WARN: relay health check failed; classifying via task state",
+     "t": "[supervision.lo] 2026-12-01T23:10:53-04:00 [relay-supervisor] WARN: relay health check failed; classifying via task state",
      "c": "err"
     },
     {
-     "t": "[supervision.lo] 2026-11-25T18:11:02-04:00 [relay-supervisor] WARN: endpoint down; task=None listener=None relay_procs=0",
+     "t": "[supervision.lo] 2026-12-01T23:10:59-04:00 [relay-supervisor] WARN: endpoint down; task=None listener=None relay_procs=0",
      "c": "warn"
     },
     {
-     "t": "[supervision.lo] 2026-11-25T18:11:02-04:00 [relay-supervisor] ERROR: ALERT: scheduled task KaviTV-relay not found; cannot recover",
+     "t": "[supervision.lo] 2026-12-01T23:10:59-04:00 [relay-supervisor] ERROR: ALERT: scheduled task KaviTV-relay not found; cannot recover",
      "c": "err"
     },
     {
-     "t": "[supervision.lo] 2026-11-25T18:11:02-04:00 [relay-supervisor] ERROR: relay DOWN after recovery attempt (consecutive failures: 7079)",
+     "t": "[supervision.lo] 2026-12-01T23:10:59-04:00 [relay-supervisor] ERROR: relay DOWN after recovery attempt (consecutive failures: 7102)",
      "c": "err"
     }
    ]
